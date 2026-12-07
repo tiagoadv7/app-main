@@ -1,0 +1,33 @@
+{
+    "title": "Control Remoto",
+    "messages": {
+        "url_not_provided": "Informe la IP de la conexión",
+        "failed_to_connect": "¡Error al conectar! Verifique si la URL es correcta y si el programa está transmitiendo.",
+        "http_error": "Error HTTP",
+        "invalid_url": "URL inválida",
+        "success": "¡Conexión realizada con éxito!",
+        "get_ip": "Obtenga la dirección IP utilizando la opción 'Transmitir' del programa.",
+        "invalid_token": "Token inválido",
+        "error": "Error al acceder al enlace"
+    },
+    "info_module": "Funciona con LouvorJA de escritorio en la versión 26.3 o superior, conectado a la misma red (Wi-Fi) que este dispositivo.",
+    "labels": {
+        "ip": "IP de la Conexión",
+        "test_connection": "Probar Conexión",
+        "disconnect": "Desconectar",
+        "token": "Token",
+        "connect": "Conectar",
+        "ip_placeholder": "Ej.: 192.168.0.10:8080"
+    },
+    "status": {
+        "connected": "Conectado al programa",
+        "disconnected": "Desconectado",
+        "disconnected_hint": "Conéctate para reproducir las canciones en la computadora del culto",
+        "connected_info": "Las canciones elegidas aquí se ejecutarán en el LouvorJA de la computadora conectada."
+    },
+    "steps": {
+        "1": "En el LouvorJA de la computadora, abre la opción <b>Transmitir</b>.",
+        "2": "Copia la <b>IP</b> y el <b>Token</b> que aparecen allí.",
+        "3": "Pégalos abajo y toca <b>Conectar</b>."
+    }
+}

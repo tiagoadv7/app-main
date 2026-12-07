@@ -1,0 +1,46 @@
+{
+    "alerts": {
+        "not_loaded": "¡Ocurrió un error al cargar este audio!",
+        "close": "¿Quieres cerrar esta presentacion?",
+        "open_remote": "La música se abre en tu aplicación de escritorio.",
+        "open_remote_error": "Se produjo un error al reproducir tu música en la aplicación de escritorio. Comprueba si la transmisión está activada o desactiva la conexión remota para reproducirla en esta ubicación."
+    },
+    "general": {
+        "sung": "Cantado",
+        "instrumental": "Pista",
+        "no_audio": "Sin Audio",
+        "lyric": "Letra de la Canción",
+        "track": "Pista",
+        "slides": "Diapositivas",
+        "open": "Abrir pantalla de reproducción"
+    },
+    "menu": {
+        "file_sung": "Archivo Cantado",
+        "file_instrumental": "Archivo de Pista"
+    },
+    "fullscreen": {
+        "close": "Salir de pantalla completa",
+        "slides": "Diapositivas",
+        "prev": "Diapositiva anterior",
+        "next": "Siguiente diapositiva",
+        "play": "Reproducir",
+        "pause": "Pausar",
+        "seek": "Posición de la música",
+        "rewind": "Retroceder 10 segundos",
+        "forward": "Avanzar 10 segundos",
+        "mute": "Activar/desactivar sonido",
+        "volume": "Volumen",
+        "queue": "Canción del álbum",
+        "prev_track": "Canción anterior",
+        "next_track": "Siguiente canción",
+        "hint": "Desliza para cambiar la diapositiva · toca para ver los controles"
+    },
+    "inputs": {
+        "lazy_load": "Carga Dinámica",
+        "lazy_load_tooltip": "Si se desmarca, el audio solo se reproducirá después de cargarse completamente en la memoria.",
+        "fade_audio": "Efecto de Desvanecimiento en el audio",
+        "fade_audio_tooltip": "Si se marca, el audio reducirá o aumentará el volumen suavemente al pausar o reproducir.",
+        "musician_mode": "Modo Músico",
+        "musician_mode_tooltip": "Proyecta solo la letra, sin imágenes de fondo — ideal para el monitor de los músicos en el escenario. Se aplica a todas las proyecciones hasta que lo desactives."
+    }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "liturgy",
+  "name": "Liturgia",
+  "description": "Planeje o culto de cada dia em uma linha do tempo com blocos, horários, duração e anotações",
+  "category": "planning",
+  "icon": "mdi-timeline-clock-outline",
+  "dependencies": ["musics", "bible", "media", "link", "sermon"],
+  "moduleOptions": {
+    "size": "large"
+  }
+}
