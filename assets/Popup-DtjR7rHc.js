@@ -1,0 +1,1 @@
+import{_ as o,r as n,o as t,b as r,q as s}from"./index-BwApnYHm.js";import{S as c}from"./Screen-CFaid6un.js";const p={name:"PopupScreenPage",components:{Screen:c},computed:{module_id(){return s.id},module(){return this.$modules.get(this.module_id)}}};function a(m,u,_,d,i,f){const e=n("Screen");return t(),r(e)}const $=o(p,[["render",a]]);export{$ as default};
