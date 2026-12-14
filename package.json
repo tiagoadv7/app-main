@@ -140,8 +140,8 @@
     ],
     "publish": {
       "provider": "github",
-      "owner": "louvorja",
-      "repo": "app",
+      "owner": "tiagoadv7",
+      "repo": "app-main",
       "releaseType": "release"
     }
   }

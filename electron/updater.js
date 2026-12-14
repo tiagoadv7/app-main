@@ -53,8 +53,10 @@ const { RELEASE_NOTES, getNotes } = require('./release-notes');
 
 let autoUpdater = null;
 
-const GITHUB_OWNER = 'louvorja';
-const GITHUB_REPO = 'app';
+// Branch de TESTE de release: aponta para o repositório pessoal
+// (tiagoadv7/app-main). Na PR/produção é louvorja/app.
+const GITHUB_OWNER = 'tiagoadv7';
+const GITHUB_REPO = 'app-main';
 const GITHUB_RELEASES_URL = `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/releases?per_page=20`;
 
 /** @type {import('electron').BrowserWindow | null} */
